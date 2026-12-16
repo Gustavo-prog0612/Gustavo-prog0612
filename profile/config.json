@@ -1,0 +1,46 @@
+{
+  "username": "Gustavo-prog0612",
+  "name": "GUSTAVO",
+  "role": "Full Stack Developer",
+  "location": "",
+  "about": [
+    {
+      "message": "Construindo experiências e ferramentas para a web",
+      "date": "Hoje"
+    },
+    {
+      "message": "Explorando software, eletrônica e soluções interativas",
+      "date": "Em andamento"
+    },
+    {
+      "message": "Desenvolvendo o FuelGuard Virtual",
+      "date": "Projeto público"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "fuelguard-virtual",
+      "url": "https://github.com/Gustavo-prog0612/fuelguard-virtual",
+      "description": "Simulador e estação de projeto CAD/EDA com ESP32 e RP2040",
+      "language": "TypeScript",
+      "tags": [
+        "ESP32",
+        "RP2040"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Gustavo-prog0612"
+    }
+  ],
+  "avatar": "profile/avatar.png"
+}
