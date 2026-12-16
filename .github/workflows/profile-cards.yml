@@ -10,6 +10,9 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/profile-cards.yml'
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
