@@ -26,5 +26,19 @@
   ],
   "projects": [],
   "links": [],
-  "avatar": "profile/avatar.png"
+  "avatar": "profile/avatar.png",
+  "skills": [
+    {
+      "name": "Python",
+      "level": 84
+    },
+    {
+      "name": "C++",
+      "level": 70
+    },
+    {
+      "name": "CSS",
+      "level": 92
+    }
+  ]
 }
