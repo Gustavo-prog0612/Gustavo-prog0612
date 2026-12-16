@@ -24,18 +24,7 @@
     "Node.js",
     "GitHub"
   ],
-  "projects": [
-    {
-      "name": "fuelguard-virtual",
-      "url": "https://github.com/Gustavo-prog0612/fuelguard-virtual",
-      "description": "Simulador e estação de projeto CAD/EDA com ESP32 e RP2040",
-      "language": "TypeScript",
-      "tags": [
-        "ESP32",
-        "RP2040"
-      ]
-    }
-  ],
+  "projects": [],
   "links": [],
   "avatar": "profile/avatar.png"
 }
