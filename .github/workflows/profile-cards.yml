@@ -1,15 +1,11 @@
 name: Profile cards
 on:
   schedule:
-    - cron: '23 3 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
-    paths:
-      - 'profile/**'
-      - '!profile/cards/**'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/profile-cards.yml'
+    branches:
+      - main
 concurrency:
   group: profile-cards
   cancel-in-progress: false
@@ -20,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
